@@ -1,7 +1,7 @@
 {
     "version":  "bee-monitor-endpoint-sync-v3-20261103",
     "phase":  "running",
-    "external_api_url":  "https://bias-projectors-levels-exploring.trycloudflare.com",
-    "updated_at":  "2026-12-05T06:07:43.1399348+09:00",
+    "external_api_url":  "https://philips-fine-intake-show.trycloudflare.com",
+    "updated_at":  "2026-12-05T17:27:49.5761385+09:00",
     "note":  "Protected gateway 8788; paired bearer required."
 }
