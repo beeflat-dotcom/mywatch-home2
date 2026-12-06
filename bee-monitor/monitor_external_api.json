@@ -1,7 +1,7 @@
 {
     "version":  "bee-monitor-endpoint-sync-v3-20261103",
     "phase":  "running",
-    "external_api_url":  "https://geek-climbing-listing-rick.trycloudflare.com",
-    "updated_at":  "2026-12-06T06:07:42.6901633+09:00",
+    "external_api_url":  "https://projector-bloom-metadata-atlanta.trycloudflare.com",
+    "updated_at":  "2026-12-07T06:07:45.2978642+09:00",
     "note":  "Protected gateway 8788; paired bearer required."
 }
