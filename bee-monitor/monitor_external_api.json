@@ -1,7 +1,7 @@
 {
     "version":  "bee-monitor-endpoint-sync-v3-20261103",
     "phase":  "running",
-    "external_api_url":  "https://expired-hampton-backing-prototype.trycloudflare.com",
-    "updated_at":  "2026-12-07T17:27:43.6972578+09:00",
+    "external_api_url":  "https://calendars-nursery-hats-hans.trycloudflare.com",
+    "updated_at":  "2026-12-08T06:07:44.8428810+09:00",
     "note":  "Protected gateway 8788; paired bearer required."
 }
