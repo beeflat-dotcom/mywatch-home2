@@ -1,7 +1,7 @@
 {
     "version":  "bee-monitor-endpoint-sync-v3-20261103",
     "phase":  "running",
-    "external_api_url":  "https://actor-spice-archived-luke.trycloudflare.com",
-    "updated_at":  "2026-12-31T06:17:43.3265673+09:00",
+    "external_api_url":  "https://abc-afford-coupon-periodic.trycloudflare.com",
+    "updated_at":  "2027-01-01T06:05:41.9348715+09:00",
     "note":  "Protected gateway 8788; paired bearer required."
 }
